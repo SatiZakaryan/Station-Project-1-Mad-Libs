@@ -1,83 +1,27 @@
-Python Mad Libs Game
-
-A simple Mad Libs game written in Python.
-The program allows users to choose a story template, enter custom words, and generate a funny story!
-
-Features
-
-User can choose between 3 different templates
-
-Program asks the user to input different types of words (noun, verb, adjective, etc.)
-
-Generates a complete story based on the user’s inputs
-
-Uses Python’s built-in random library
-
-Allows replaying the game multiple times
-
+Mad Libs Game 
+This is a small Python project where I created a simple Mad Libs game. The program lets the user choose between different story templates, asks them to enter random words (like nouns, verbs, adjectives, numbers, etc.), and then generates a funny story using those words.
+The goal of this project was to practice basic Python concepts like functions, loops, conditionals, user input, and string formatting.
 How It Works
+When you run the program:
+You choose one of three story templates:
+1.The Hospital
+2.Camping Trip
+3.Enchanted Castle
 
-The user selects one of three templates:
-
-The Hospital
-
-Camping Trip
-
-Enchanted Castle
-
-The program prompts the user to enter specific words (example: Enter a number, Enter a noun, etc.).
-
-The completed story is displayed using the user’s inputs.
-
-The user can choose to play again or exit.
-
- How to Run the Program
- Make sure Python is installed
-
-You can check by running:
-
-python --version
-
-Run the script
+The program asks you to type different kinds of words (for example: “Enter a noun” or “Enter a number”).
+After you finish entering the words, the full story is printed using your inputs.
+You can choose to play again or exit the program.
+If the user enters an invalid template number, the program randomly selects one using Python’s built-in random library.
+How to Run
+Make sure you have Python 3 installed.
+Then run the file from the terminal:
 python mad_libs.py
-
- Project Structure
-mad_libs.py
-README.md
-
-Requirements
-
-Python 3.x
-
-No external libraries required (only built-in random module)
-
-Learning Objectives
-
-This project demonstrates:
-
-Using input() and print()
-
-Working with functions
-
-Using loops (while)
-
-Conditional statements (if, elif, else)
-
-Using the random module
-
-String formatting with f-strings
-
-Future Improvements (Optional Ideas)
-
-Add more templates
-
-Improve input validation
-
-Add score tracking
-
-Convert to a GUI version
-
-Save generated stories to a file
-
-Author
-Satenik Zaqaryan
+Follow the prompts in the terminal and enjoy the story you create.
+What I Practiced
+1)Using print() and input()
+2)Creating and calling functions
+3)Working with while loops
+4)Using if/elif/else
+5)Importing and using the random module
+6)Formatting strings with f-strings
+This project is simple, but it helped me understand how user interaction works in Python and how to build small interactive programs.
